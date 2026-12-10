@@ -1,0 +1,16 @@
+{
+  "style": "Photorealistic cinematic photograph, 3:2 landscape, shot on a full-frame camera with a 35-50mm lens, shallow depth of field, natural or practical lighting only, soft film grain, warm muted colour grade, candid mid-laugh expressions, believable skin texture and fabric detail, no text overlays, no illustration or CGI look.",
+  "characters": "Two recurring characters, who must look exactly like the people in the reference images: (1) a man in his early 30s with short, swept dark-brown hair and a full, neatly trimmed dark beard; (2) a slim, pale man with swept-back vivid orange-red hair and a warm, wide smile. Keep their faces, hair and builds consistent with the references.",
+  "references": [
+    "docs/poppet/scene01_film-set-chairs.png",
+    "docs/poppet/scene03_british-cafe.png",
+    "docs/poppet/scene06_band-stage.png"
+  ],
+  "scenes": [
+    {
+      "file": "scene05_example-record-shop.png",
+      "title": "Scene 5 – Record shop",
+      "prompt": "The two characters browsing vinyl in a cluttered independent record shop, one holding up an album sleeve and laughing, crates of records and band posters behind them, warm tungsten light from shop-front windows."
+    }
+  ]
+}
