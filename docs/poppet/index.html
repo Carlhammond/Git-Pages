@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poppet – Scene Illustrations</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 2rem 1rem; background: #f6f6f8; color: #222; }
+  @media (prefers-color-scheme: dark) { body { background: #16161a; color: #eee; } .card { background: #222228; } }
+  main { max-width: 1100px; margin: 0 auto; }
+  h1 { margin-top: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+  .card { display: block; background: #fff; border-radius: 10px; overflow: hidden; text-decoration: none; color: inherit;
+          box-shadow: 0 1px 4px rgba(0,0,0,.2); transition: transform .15s; }
+  .card:hover, .card:focus { transform: translateY(-3px); }
+  .card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .card span { display: block; padding: .6rem .8rem; font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Poppet – Scene Illustrations</h1>
+  <div class="grid" id="grid">
+    <!-- Add a new image by copying one <a> block -->
+    <a class="card" href="scene01_film-set-chairs.png"><img loading="lazy" src="scene01_film-set-chairs.png" alt=""><span>Scene 1 – Film set chairs</span></a>
+    <a class="card" href="scene02_film-set-in-character.png"><img loading="lazy" src="scene02_film-set-in-character.png" alt=""><span>Scene 2 – Film set, in character</span></a>
+    <a class="card" href="scene03_british-cafe.png"><img loading="lazy" src="scene03_british-cafe.png" alt=""><span>Scene 3 – British café</span></a>
+    <a class="card" href="scene04_street-walk.png"><img loading="lazy" src="scene04_street-walk.png" alt=""><span>Scene 4 – Street walk</span></a>
+    <a class="card" href="scene06_band-stage.png"><img loading="lazy" src="scene06_band-stage.png" alt=""><span>Scene 6 – Band stage</span></a>
+    <a class="card" href="scene08_best-mates-selfie.png"><img loading="lazy" src="scene08_best-mates-selfie.png" alt=""><span>Scene 8 – Best mates selfie</span></a>
+  </div>
+</main>
+</body>
+</html>
